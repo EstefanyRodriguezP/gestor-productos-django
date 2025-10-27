@@ -1,0 +1,6 @@
+{% extends "admin/base_site.html" %}
+{% block content %}
+  <h1>Acceso restringido temporalmente</h1>
+  <p>{{ lock_reason }}</p>
+  <p>Intenta nuevamente en {{ remaining_seconds }} segundos.</p>
+{% endblock %}

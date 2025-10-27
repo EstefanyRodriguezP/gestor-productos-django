@@ -1,0 +1,170 @@
+[
+{
+  "model": "productos.producto",
+  "pk": 1,
+  "fields": {
+    "nombre": "Laptop Lenovo IdeaPad 3",
+    "descripcion": "Port�til con procesador AMD Ryzen 5",
+    "precio": "499990.00",
+    "stock": 10,
+    "creado_en": "2025-10-27T15:27:01.748Z"
+  }
+},
+{
+  "model": "productos.producto",
+  "pk": 2,
+  "fields": {
+    "nombre": "Aud�fonos Sony WH-1000XM4",
+    "descripcion": "Inal�mbricos con cancelaci�n de ruido",
+    "precio": "199990.00",
+    "stock": 5,
+    "creado_en": "2025-10-27T15:27:24.495Z"
+  }
+},
+{
+  "model": "productos.producto",
+  "pk": 3,
+  "fields": {
+    "nombre": "Mouse Logitech M185",
+    "descripcion": "Mouse inal�mbrico compacto",
+    "precio": "9990.00",
+    "stock": 25,
+    "creado_en": "2025-10-27T15:27:42.165Z"
+  }
+},
+{
+  "model": "productos.producto",
+  "pk": 4,
+  "fields": {
+    "nombre": "Teclado Mec�nico Redragon",
+    "descripcion": "Retroiluminado RGB",
+    "precio": "49990.00",
+    "stock": 15,
+    "creado_en": "2025-10-27T15:27:59.753Z"
+  }
+},
+{
+  "model": "productos.producto",
+  "pk": 5,
+  "fields": {
+    "nombre": "Monitor LG 24\" Full HD",
+    "descripcion": "Monitor LED 75Hz",
+    "precio": "119990.00",
+    "stock": 8,
+    "creado_en": "2025-10-27T15:28:17.465Z"
+  }
+},
+{
+  "model": "auth.user",
+  "pk": 1,
+  "fields": {
+    "password": "pbkdf2_sha256$1000000$5vpHT0CTLeN4TwAJepfCoS$vXG7+YEHW8S+wLTVKbOlpUfV4Kqu3x/hHFmzONGH4Ec=",
+    "last_login": "2025-10-27T15:47:05.082Z",
+    "is_superuser": true,
+    "username": "super",
+    "first_name": "",
+    "last_name": "",
+    "email": "super@super.com",
+    "is_staff": true,
+    "is_active": true,
+    "date_joined": "2025-10-27T14:05:59Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "auth.user",
+  "pk": 2,
+  "fields": {
+    "password": "pbkdf2_sha256$1000000$WfsuisQnhDjpGpgJgcVyQa$iKLNAMWKUhs1gTW7jpw0Vk9YiMLbyYiwq7WpsCiEgFc=",
+    "last_login": "2025-10-27T15:47:22.718Z",
+    "is_superuser": false,
+    "username": "admin_prueba",
+    "first_name": "",
+    "last_name": "",
+    "email": "",
+    "is_staff": true,
+    "is_active": true,
+    "date_joined": "2025-10-27T14:07:41.161Z",
+    "groups": [
+      1
+    ],
+    "user_permissions": []
+  }
+},
+{
+  "model": "auth.user",
+  "pk": 3,
+  "fields": {
+    "password": "pbkdf2_sha256$1000000$9c8ZsaiYf6a1JPBoPoRZyu$rf3nlyBI3NWKJnDXXO3ZKq5AM0shdwtSBJbqzDi6dwM=",
+    "last_login": "2025-10-27T15:49:26.562Z",
+    "is_superuser": false,
+    "username": "gestor_prueba",
+    "first_name": "",
+    "last_name": "",
+    "email": "",
+    "is_staff": true,
+    "is_active": true,
+    "date_joined": "2025-10-27T14:07:42.250Z",
+    "groups": [
+      2
+    ],
+    "user_permissions": []
+  }
+},
+{
+  "model": "auth.user",
+  "pk": 4,
+  "fields": {
+    "password": "pbkdf2_sha256$1000000$1TAGoCBZZP4RKVDUGKLeB2$O1uBXL9wOp4Jxb5FGPadajJNAu/VFFA9BCLA/XuOxb0=",
+    "last_login": "2025-10-27T15:49:46.185Z",
+    "is_superuser": false,
+    "username": "lector_prueba",
+    "first_name": "",
+    "last_name": "",
+    "email": "",
+    "is_staff": true,
+    "is_active": true,
+    "date_joined": "2025-10-27T14:07:43.275Z",
+    "groups": [
+      3
+    ],
+    "user_permissions": []
+  }
+},
+{
+  "model": "auth.group",
+  "pk": 1,
+  "fields": {
+    "name": "Administradores",
+    "permissions": [
+      25,
+      26,
+      27,
+      28
+    ]
+  }
+},
+{
+  "model": "auth.group",
+  "pk": 2,
+  "fields": {
+    "name": "Gestores de Productos",
+    "permissions": [
+      25,
+      26,
+      28
+    ]
+  }
+},
+{
+  "model": "auth.group",
+  "pk": 3,
+  "fields": {
+    "name": "Lectores",
+    "permissions": [
+      28
+    ]
+  }
+}
+]
